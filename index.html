@@ -1,105 +1,77 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f1e9">
-  <title>Suresh &amp; Gayathiri — Wedding Celebration</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suresh &amp; Gayathiri | Wedding Invitation</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Noto+Serif+Tamil:wght@400;600&family=Poppins:wght@400&family=Yeseva+One&family=Parisienne&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <div class="loader" aria-label="Loading invitation"><span class="loader-flower">✿</span><span>Our celebration begins</span></div>
-  <div class="petal-layer" aria-hidden="true"></div>
+<body class="closed">
+<div id="cover">
+  <i class="door l"></i><i class="door r"></i>
+  <i class="frame"></i>
+  <div class="front">
+    <div class="emblem"><img src="vinayagar.png" alt="Vinayagar"></div>
+    <hr>
+    <h2>Suresh weds Gayathiri</h2>
+    <button id="open" type="button">Tap to open</button>
+  </div>
+</div>
+<div class="page-frame" aria-hidden="true">
+  <span class="corner tl"></span>
+  <span class="corner tr"></span>
+  <span class="corner bl"></span>
+  <span class="corner br"></span>
+</div>
+<div id="petals" aria-hidden="true"></div>
+<button id="music" type="button" hidden aria-label="Play or pause music">♫</button>
+<audio id="song" src="music.mp3" loop preload="metadata"></audio>
 
-  <header class="topbar">
-    <a class="monogram" href="#home">S <i>&amp;</i> G</a>
-    <nav><a href="#celebration">Celebration</a><a href="#venue">Venue</a><a href="#wedding-days">Wedding Days</a></nav>
-  </header>
+<main>
+<section class="hero">
+  <div class="emblem reveal"><img src="vinayagar.png" alt="Vinayagar"></div>
+  <p class="caps reveal">With so much love<br>and our families' blessings</p>
+  <p class="soft reveal">we would love for you to be there when</p>
+  <h1 class="script reveal"><span>Suresh</span><small>weds</small><span>Gayathiri</span></h1>
+  <p class="date reveal">19 &amp; 20 · January · 2027</p>
+  <a class="scroll" href="#venue"><b>♥</b>come see<i></i></a>
+</section>
 
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-frame">
-        <div class="curtain curtain-left"></div><div class="curtain curtain-right"></div>
-        <div class="canopy"><span>✿</span><span>❀</span><span>✿</span></div>
-        <div class="hero-copy">
-          <p class="eyebrow fade-up">TOGETHER WITH OUR FAMILIES</p>
-          <p class="tiny-line fade-up">REQUEST THE PLEASURE OF YOUR COMPANY</p>
-          <h1 class="name-animation"><span class="name-line"><span class="name-letter">S</span><span class="name-letter">u</span><span class="name-letter">r</span><span class="name-letter">e</span><span class="name-letter">s</span><span class="name-letter">h</span></span> <em class="name-letter">&amp;</em><br><span class="name-line"><span class="name-letter">G</span><span class="name-letter">a</span><span class="name-letter">y</span><span class="name-letter">a</span><span class="name-letter">t</span><span class="name-letter">h</span><span class="name-letter">i</span><span class="name-letter">r</span><span class="name-letter">i</span></span></h1>
-          <div class="ornament fade-up">❧</div>
-          <p class="hero-sub fade-up">TWO HEARTS · ONE BEAUTIFUL BEGINNING</p>
-          <p class="hero-dates fade-up">19 — 20 JANUARY 2027</p>
-          <a class="scroll-cue" href="#celebration"><span></span> SCROLL TO EXPLORE</a>
-        </div>
-      </div>
-    </section>
+<section id="venue">
+  <h2 class="script reveal">Where to find us</h2>
+  <p class="reveal">Come join us, we would love to see you there.</p>
+  <article class="card reveal">
+    <svg class="icon" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 22h24q-3 9-12 9T8 22zM20 31v6M12 37h16M20 6q7 8 0 13-7-5 0-13z"/></svg><h3>Reception</h3>
+    <p lang="ta">திருமண வரவேற்பு விழா</p>
+    <p class="time">6:00 PM – 9:00 PM</p>
+    <p>Tuesday · 19 January 2027</p>
+  <a class="loc" href="https://maps.app.goo.gl/azyAaYYfi7UZjihH7?g_st=aw" target="_blank" rel="noopener"><i class="pin" aria-hidden="true"></i> Location <b>♥</b></a>
+  </article>
+  <article class="card reveal">
+    <svg class="icon" viewBox="0 0 40 40" aria-hidden="true"><path d="M4 30h32M11 30a9 9 0 0 1 18 0M20 10v6M7 17l5 5M33 17l-5 5"/></svg><h3>Mugurtham</h3>
+    <p lang="ta">சுப முஹூர்த்தம்</p>
+    <p class="time">4:30 AM – 5:30 AM</p>
+    <p>Wednesday · 20 January 2027</p>
+  <a class="loc" href="https://maps.app.goo.gl/azyAaYYfi7UZjihH7?g_st=aw" target="_blank" rel="noopener"><i class="pin" aria-hidden="true"></i> Location <b>♥</b></a>
+  </article>
+</section>
 
-    <section class="countdown-section section-pad" id="celebration">
-      <div class="leaf-divider reveal"><span>✧ ❧ ✧</span></div>
-      <p class="eyebrow reveal">SAVE THE DATES</p>
-      <h2 class="script-heading reveal">The celebration begins</h2>
-      <p class="section-intro reveal">Two special days, a lifetime of memories. We would be delighted to celebrate with you.</p>
-      <div class="event-pills reveal">
-        <div class="event-pill"><span>19 JANUARY 2027</span><strong>Reception</strong><small>6:00 PM – 9:00 PM</small></div>
-        <div class="event-pill"><span>20 JANUARY 2027</span><strong>Mugurtham</strong><small>4:30 AM – 5:30 AM</small></div>
-      </div>
-      <div class="countdown-wrap reveal">
-        <p class="eyebrow">COUNTING DOWN TO THE WEDDING</p>
-        <div class="countdown">
-          <div><strong id="days">--</strong><small>DAYS</small></div>
-          <i>:</i><div><strong id="hours">--</strong><small>HOURS</small></div>
-          <i>:</i><div><strong id="minutes">--</strong><small>MINUTES</small></div>
-          <i>:</i><div><strong id="seconds">--</strong><small>SECONDS</small></div>
-        </div>
-      </div>
-    </section>
+<section class="dark">
+  <h2 class="script reveal">Can’t Wait! Counting Down</h2>
+  <div class="count reveal">
+    <div><b id="d">00</b>Days</div><div><b id="h">00</b>Hours</div><div><b id="m">00</b>Mins</div><div><b id="s">00</b>Secs</div>
+  </div>
+</section>
 
-    <section class="venue-section section-pad" id="venue">
-      <div class="arch-card reveal">
-        <div class="arch-leaves">❧ ❀ ❧</div>
-        <p class="eyebrow light">WE WOULD LOVE TO WELCOME YOU</p>
-        <h2 class="script-heading light">The Venue</h2>
-        <div class="fine-rule"></div>
-        <h3 id="venueName">Wedding Venue</h3>
-        <p id="venueAddress">Reception: 6:00 PM – 9:00 PM<br>Mugurtham: 4:30 AM – 5:30 AM</p>
-        <a class="map-preview map-image-link" href="https://maps.app.goo.gl/iij16UTVL4X66CrG6" target="_blank" rel="noopener noreferrer" aria-label="Open wedding venue in Google Maps">
-          <img src="map-preview.jpg" alt="Map preview — click to open the wedding venue in Google Maps">
-        </a>
-      </div>
-    </section>
-
-    <section class="timeline-section section-pad" id="wedding-days">
-      <div class="drape-heading reveal">
-        <p class="eyebrow">JOIN US FOR THE CELEBRATIONS</p>
-        <h2 class="script-heading">Wedding Days</h2>
-        <p class="date-label">JANUARY 2027</p>
-      </div>
-      <div class="timeline">
-        <article class="timeline-item reveal">
-          <div class="timeline-date">19 <small>JAN</small></div>
-          <div class="timeline-dot"></div>
-          <div class="timeline-content"><span>THE FIRST CELEBRATION · 19 JANUARY 2027</span><h3>Reception</h3><p>6:00 PM – 9:00 PM<br>Come celebrate, share a meal and make wonderful memories with us.</p></div>
-        </article>
-        <article class="timeline-item reveal">
-          <div class="timeline-date">20 <small>JAN</small></div>
-          <div class="timeline-dot"></div>
-          <div class="timeline-content"><span>THE BIG DAY · 20 JANUARY 2027</span><h3>Mugurtham</h3><p>4:30 AM – 5:30 AM<br>With the blessings of our families, we begin our forever.</p></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="closing-section">
-      <div class="closing-florals">✿ ❀ ✿ ❧ ✿ ❀ ✿</div>
-      <p class="eyebrow light reveal">WITH LOVE AND HAPPINESS</p>
-      <h2 class="script-heading light reveal">We can't wait to celebrate with you</h2>
-      <div class="closing-names reveal">Suresh <i>&amp;</i> Gayathiri</div>
-      <p class="closing-date reveal">19 · 20 JANUARY 2027</p>
-      <p class="closing-thanks reveal">Your blessings and good wishes mean the world to us.</p>
-    </section>
-  </main>
-  <footer>MADE WITH LOVE · SURESH &amp; GAYATHIRI</footer>
-  <script src="script.js"></script>
+<section>
+  <hr class="orn reveal">
+  <div class="mini reveal"><img src="vinayagar.png" alt="Vinayagar"></div>
+  <p class="quote reveal">Your presence and blessings are the greatest gift to us.</p>
+  <p class="reveal" lang="ta">நல்வாழ்த்துக்கள்</p>
+  <p class="caps reveal">Suresh &amp; Gayathiri</p>
+</section>
+</main>
+<script src="script.js"></script>
 </body>
 </html>
